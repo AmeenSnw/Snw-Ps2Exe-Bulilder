@@ -143,13 +143,7 @@ with no external dependencies. Internally it uses:
 - **ConcurrentQueue-free** design — no threading issues
 - **Async patterns** with `Dispatcher.Invoke` for responsive UI
 
-For more detail, see [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
-
 ---
-
-## 📝 Changelog
-
-See [CHANGELOG.md](CHANGELOG.md) for full version history.
 
 ### Recent — v0.01
 - x86 / x64 / Auto / Both architecture selection
